@@ -59,4 +59,4 @@ uvicorn api:app --reload
 
 ## Author
 
-Govardhan Chowdary
+Sravani Gorintla
